@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:01:13.239Z",
+  "updatedAt": "2026-12-01T15:56:19.857Z",
   "assets": [
     "BTC",
     "ETH",
@@ -15183,6 +15183,56 @@
           "exchangeUsd": 669321247,
           "contractUsd": 0,
           "whaleNetFlowUsd": -1180121,
+          "exchangeNetFlowUsd": 0,
+          "exchangeReserveAmount": 9300003.43
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "assets": {
+        "BTC": {
+          "price": 59301,
+          "whaleUsd": 8855269484,
+          "exchangeUsd": 33830721779,
+          "contractUsd": 0,
+          "whaleNetFlowUsd": 0,
+          "exchangeNetFlowUsd": 0,
+          "exchangeReserveAmount": 570491.59
+        },
+        "ETH": {
+          "price": 1656.99,
+          "whaleUsd": 9611,
+          "exchangeUsd": 6265586196,
+          "contractUsd": 155831134926,
+          "whaleNetFlowUsd": 0,
+          "exchangeNetFlowUsd": 110736009,
+          "exchangeReserveAmount": 3781305.98
+        },
+        "USDT": {
+          "price": 0.999107,
+          "whaleUsd": 34623598180,
+          "exchangeUsd": 16865388807,
+          "contractUsd": 0,
+          "whaleNetFlowUsd": 216434714,
+          "exchangeNetFlowUsd": 8457440,
+          "exchangeReserveAmount": 16880463060.56
+        },
+        "USDC": {
+          "price": 0.999511,
+          "whaleUsd": 22218958720,
+          "exchangeUsd": 0,
+          "contractUsd": 0,
+          "whaleNetFlowUsd": 111892196,
+          "exchangeNetFlowUsd": 0,
+          "exchangeReserveAmount": 0
+        },
+        "SOL": {
+          "price": 72.04,
+          "whaleUsd": 1576563,
+          "exchangeUsd": 669972247,
+          "contractUsd": 0,
+          "whaleNetFlowUsd": -990706,
           "exchangeNetFlowUsd": 0,
           "exchangeReserveAmount": 9300003.43
         }
