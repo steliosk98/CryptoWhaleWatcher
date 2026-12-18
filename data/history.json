@@ -1,61 +1,5 @@
 [
   {
-    "t": "2026-08-21T01:36:08.382Z",
-    "totalUsd": 364591682684,
-    "assets": {
-      "BTC": {
-        "totalAmount": 739150.9,
-        "totalUsd": 55241920574,
-        "netFlowUsd": -49266324,
-        "priceUsd": 74737,
-        "whaleUsd": 11160287873,
-        "exchangeUsd": 44081632941,
-        "whaleNetFlowUsd": 0,
-        "exchangeNetFlowUsd": -49266630
-      },
-      "ETH": {
-        "totalAmount": 94083700.03,
-        "totalUsd": 221934980829,
-        "netFlowUsd": 92938558,
-        "priceUsd": 2358.91,
-        "whaleUsd": 15663,
-        "exchangeUsd": 9963273653,
-        "whaleNetFlowUsd": 0,
-        "exchangeNetFlowUsd": -9979534
-      },
-      "USDT": {
-        "totalAmount": 60696803367.71,
-        "totalUsd": 60675923667,
-        "netFlowUsd": -20561193,
-        "priceUsd": 0.999656,
-        "whaleUsd": 39494941904,
-        "exchangeUsd": 21180981763,
-        "whaleNetFlowUsd": -11535276,
-        "exchangeNetFlowUsd": -9025917
-      },
-      "USDC": {
-        "totalAmount": 25665361349.02,
-        "totalUsd": 25659868962,
-        "netFlowUsd": -38009869,
-        "priceUsd": 0.999786,
-        "whaleUsd": 25659868962,
-        "exchangeUsd": 0,
-        "whaleNetFlowUsd": -38009869,
-        "exchangeNetFlowUsd": 0
-      },
-      "SOL": {
-        "totalAmount": 12189207.54,
-        "totalUsd": 1078988652,
-        "netFlowUsd": 9814320,
-        "priceUsd": 88.52,
-        "whaleUsd": 3676313,
-        "exchangeUsd": 1075312338,
-        "whaleNetFlowUsd": -130034,
-        "exchangeNetFlowUsd": 9944355
-      }
-    }
-  },
-  {
     "t": "2026-08-21T06:53:23.397Z",
     "totalUsd": 366735985605,
     "assets": {
@@ -20155,6 +20099,62 @@
         "whaleUsd": 1557933,
         "exchangeUsd": 497700190,
         "whaleNetFlowUsd": -2043213,
+        "exchangeNetFlowUsd": 0
+      }
+    }
+  },
+  {
+    "t": "2026-12-18T21:43:20.074Z",
+    "totalUsd": 240143567136,
+    "assets": {
+      "BTC": {
+        "totalAmount": 306343.36,
+        "totalUsd": 13957309629,
+        "netFlowUsd": 0,
+        "priceUsd": 45561,
+        "whaleUsd": 6803509772,
+        "exchangeUsd": 7153800053,
+        "whaleNetFlowUsd": 0,
+        "exchangeNetFlowUsd": 0
+      },
+      "ETH": {
+        "totalAmount": 99065195.9,
+        "totalUsd": 148480896916,
+        "netFlowUsd": 71876756,
+        "priceUsd": 1498.82,
+        "whaleUsd": 8948,
+        "exchangeUsd": 6361810840,
+        "whaleNetFlowUsd": 0,
+        "exchangeNetFlowUsd": 42491427
+      },
+      "USDT": {
+        "totalAmount": 53139770442,
+        "totalUsd": 53098268281,
+        "netFlowUsd": 321723836,
+        "priceUsd": 0.999219,
+        "whaleUsd": 35360941202,
+        "exchangeUsd": 17737327079,
+        "whaleNetFlowUsd": 164607042,
+        "exchangeNetFlowUsd": 157116794
+      },
+      "USDC": {
+        "totalAmount": 24098948017.68,
+        "totalUsd": 24089694022,
+        "netFlowUsd": 35987709,
+        "priceUsd": 0.999616,
+        "whaleUsd": 24089694022,
+        "exchangeUsd": 0,
+        "whaleNetFlowUsd": 35987709,
+        "exchangeNetFlowUsd": 0
+      },
+      "SOL": {
+        "totalAmount": 9028062.96,
+        "totalUsd": 517398288,
+        "netFlowUsd": -6468,
+        "priceUsd": 57.31,
+        "whaleUsd": 1608092,
+        "exchangeUsd": 515790197,
+        "whaleNetFlowUsd": -6468,
         "exchangeNetFlowUsd": 0
       }
     }
