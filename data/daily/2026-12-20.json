@@ -1,0 +1,558 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T04:49:20.082Z",
+  "source": "EOD snapshot from latest.json",
+  "assets": {
+    "BTC": {
+      "price": 46407,
+      "cohorts": {
+        "whale": {
+          "usd": 6929840828,
+          "amount": 149327.49,
+          "count": 3
+        },
+        "exchange": {
+          "usd": 7286635479,
+          "amount": 157015.87,
+          "count": 3
+        },
+        "contract": {
+          "usd": 0,
+          "amount": 0,
+          "count": 0
+        }
+      },
+      "netFlow": {
+        "whaleAmount": 0,
+        "whaleUsd": 0,
+        "exchangeAmount": 0.0003,
+        "exchangeUsd": 14
+      },
+      "concentration": {
+        "top10SharePct": 100,
+        "hhi": 3821
+      },
+      "movers": [
+        {
+          "address": "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h",
+          "label": "OKX",
+          "cohort": "exchange",
+          "amount": 0.0003,
+          "usd": 14
+        }
+      ],
+      "entrants": [],
+      "exits": [],
+      "balances": {
+        "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97": 157010.0834,
+        "1FeexV6bAHb8ybZjqQMjJrcCrHGW9sb6uF": 79957.2687,
+        "bc1qa5wkgaew2dkv56kfvj49j0av5nml45x9ek9hz6": 69370.1848,
+        "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": 5.7438,
+        "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo": 0.0397,
+        "1P5ZEDWTKTFGxQjZphgWPQUpe554WKDfHQ": 0.0356
+      }
+    },
+    "ETH": {
+      "price": 1544.91,
+      "cohorts": {
+        "whale": {
+          "usd": 9223,
+          "amount": 5.97,
+          "count": 1
+        },
+        "exchange": {
+          "usd": 6526543809,
+          "amount": 4224546.29,
+          "count": 10
+        },
+        "contract": {
+          "usd": 146511230049,
+          "amount": 94834799.47,
+          "count": 1
+        }
+      },
+      "netFlow": {
+        "whaleAmount": 0,
+        "whaleUsd": 0,
+        "exchangeAmount": -19999.9798,
+        "exchangeUsd": -30898169
+      },
+      "concentration": {
+        "top10SharePct": 100,
+        "hhi": 9171
+      },
+      "movers": [
+        {
+          "address": "0x5a52E96BAcdaBb82fd05763E25335261B270Efcb",
+          "label": "Binance (cold)",
+          "cohort": "exchange",
+          "amount": -19999.9998,
+          "usd": -30898200
+        },
+        {
+          "address": "0x00000000219ab540356cBB839Cbe05303d7705Fa",
+          "label": "Beacon Deposit Contract (staking)",
+          "cohort": "contract",
+          "amount": 10344.3912,
+          "usd": 15981153
+        },
+        {
+          "address": "0x9696f59E4d72E237BE84fFD425DCaD154Bf96976",
+          "label": "Binance",
+          "cohort": "exchange",
+          "amount": 0.02,
+          "usd": 31
+        }
+      ],
+      "entrants": [],
+      "exits": [],
+      "balances": {
+        "0x00000000219ab540356cBB839Cbe05303d7705Fa": 94834799.4739,
+        "0xBE0eB53F46cd790Cd13851d5EFf43D12404d33E8": 1996008.3889,
+        "0x40B38765696e3d5d8d9d834D8AaD4bB6e418E489": 1220494.8754,
+        "0xF977814e90dA44bFA03b6295A0616a897441aceC": 541971.0678,
+        "0x5a52E96BAcdaBb82fd05763E25335261B270Efcb": 466069.2719,
+        "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045": 5.9746,
+        "0x9696f59E4d72E237BE84fFD425DCaD154Bf96976": 1.0894,
+        "0x28C6c06298d514Db089934071355E5743bf21d60": 0.8183,
+        "0x4976A4A02f38326660D17bf34b431dC6e2eb2327": 0.2877,
+        "0xDFd5293D8e347dFe59E90eFd55b2956a1343963d": 0.2466,
+        "0x21a31Ee1afC51d94C2eFcCAa2092aD1028285549": 0.2411,
+        "0x2910543Af39abA0Cd09dBb2D50200b3E800A63D2": 0.0021
+      }
+    },
+    "USDT": {
+      "price": 0.999398,
+      "cohorts": {
+        "whale": {
+          "usd": 35283131900,
+          "amount": 35304385139.56,
+          "count": 98
+        },
+        "exchange": {
+          "usd": 17817130520,
+          "amount": 17827862893.66,
+          "count": 2
+        },
+        "contract": {
+          "usd": 0,
+          "amount": 0,
+          "count": 0
+        }
+      },
+      "netFlow": {
+        "whaleAmount": -110287935.563,
+        "whaleUsd": -110221542,
+        "exchangeAmount": 76672134.495,
+        "exchangeUsd": 76625978
+      },
+      "concentration": {
+        "top10SharePct": 70.92,
+        "hhi": 1236
+      },
+      "movers": [
+        {
+          "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+          "label": "Binance (cold)",
+          "cohort": "exchange",
+          "amount": 76672134.495,
+          "usd": 76625978
+        },
+        {
+          "address": "0x23878914efe38d27c4d67ab83ed1b93a74d4086a",
+          "label": null,
+          "cohort": "whale",
+          "amount": -50075746.4762,
+          "usd": -50045601
+        },
+        {
+          "address": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+          "label": null,
+          "cohort": "whale",
+          "amount": -47749241.8785,
+          "usd": -47720497
+        },
+        {
+          "address": "0xaa8ba7d4611437141192e7ceced531bc0a133efb",
+          "label": null,
+          "cohort": "whale",
+          "amount": -27734978.6573,
+          "usd": -27718282
+        },
+        {
+          "address": "0x6ac38d1b2f0c0c3b9e816342b1ca14d91d5ff60b",
+          "label": null,
+          "cohort": "whale",
+          "amount": 16415634.5,
+          "usd": 16405752
+        },
+        {
+          "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+          "label": null,
+          "cohort": "whale",
+          "amount": -10030525.5598,
+          "usd": -10024487
+        }
+      ],
+      "entrants": [
+        "0x7f4cc27ecca9163587b9f8b6fc4928aa590fd0b9",
+        "0x3a9be9d5ccb98a942abd07e2461a3f528b3489b8"
+      ],
+      "exits": [
+        "0xc22166664e820cda6bf4cedbdbb4fa1e6a84c440",
+        "0x7dafba1d69f6c01ae7567ffd7b046ca03b706f83"
+      ],
+      "balances": {
+        "0xf977814e90da44bfa03b6295a0616a897441acec": 15163048323.843,
+        "0x47ac0fb4f2d84898e4d9e7b4dab3c24507a6d503": 9184997800.4933,
+        "0x6c96de32cea08842dcc4058c14d3aaad7fa41dee": 3186995047.5622,
+        "0x5754284f345afc66a98fbb0a0afe71e0f007b949": 2683613023.187,
+        "0x5a52e96bacdabb82fd05763e25335261b270efcb": 2664814569.814,
+        "0x835678a611b28684005a5e2233695fb6cbbb0007": 1947430636.3187,
+        "0x5227f603c1ee34ce3c06efe6477003bdfccb2f8c": 1175464712.8764,
+        "0x98adef6f2ac8572ec48965509d69a8dd5e8bba9d": 595821064.4091,
+        "0x23878914efe38d27c4d67ab83ed1b93a74d4086a": 577198426.1626,
+        "0xc5451b523d5fffe1351337a221688a62806ad91a": 500000101.02,
+        "0x42436286a9c8d63aafc2eebbca193064d68068f2": 500000014.36,
+        "0x69a722f0b5da3af02b4a205d6f0c285f4ed8f396": 500000011.0468,
+        "0x65a0947ba5175359bb457d3b34491edf4cbf7997": 500000007.02,
+        "0xcba38020cd7b6f51df6afaf507685add148f6ab6": 500000002.0431,
+        "0x5c52cc7c96bde8594e5b77d5b76d042cb5fae5f2": 500000002.02,
+        "0xe9172daf64b05b26eb18f07ac8d6d723acb48f99": 500000002.02,
+        "0x461249076b88189f8ac9418de28b365859e46bfd": 500000001.01,
+        "0xb0a27099582833c0cb8c7a0565759ff145113d64": 453388478.9206,
+        "0xa7c0d36c4698981fab42a7d8c783674c6fe2592d": 432989046.836,
+        "0xf418263a6468c80d3bcb71033c56aacf81b241ba": 349803143.9532,
+        "0xf833685f98eba1b99947d418c9512d27c8193b1a": 325000011.1985,
+        "0x13f52026493dccf09065952d44101c3e42b41dda": 324999990.0202,
+        "0x25c76fa90e90f5a5a6914da07baed9a9647c3dfd": 300000010.02,
+        "0x41a010131738668b86723cbbdef4627e3ab6d8ae": 280091241.9317,
+        "0xe2e7a17dff93280dec073c995595155283e3c372": 279948231.1641,
+        "0x1f7370792a057227024e7a8cc15b40e3ed171ffc": 250000020.02,
+        "0x76bf215ade956642b056b9043e014988941bbddd": 250000003.02,
+        "0x0607c628054a7db3d36eed7c4a408eda8260de09": 236023251,
+        "0xecbaba89323e2344093ee9a3b2495a15adad005a": 234999995.2,
+        "0x2f0c4d9f5b5fc81725b5ea36bfa5d8af845a9449": 225364964.0242,
+        "0x65e891ec42fcaa19459fe6221163e1a3f8cf7ea6": 220000000,
+        "0xe404fe9b7b0d0e88e77731517202fb392f67cd74": 220000000,
+        "0x7f61dc44c15ca818f96c6fc40739e5aa732e240c": 220000000,
+        "0x01f66697aec1e7de7773115243247952245fd3a4": 220000000,
+        "0x32dc16f4631a27b042a974d05c1ccf8a303e8199": 220000000,
+        "0xedc0a430dd32eb8cfcc3a344979f0e21bc48bf0d": 220000000,
+        "0x5b873ffcad5dccdc61c1a53c391fb76cb316a841": 220000000,
+        "0x7fe830ec109e112f549d6ee9d3e9540e7785997b": 220000000,
+        "0x1a557020c52f9d2495b2c12eb137ee7b5d467a4f": 220000000,
+        "0x7cfe28094f4531809992ed89060a61413116365d": 220000000,
+        "0x54a679e853281a440911f72eae0e24107e9413dc": 215762476.0265,
+        "0x0069d78b885f690964467c1b7ce5ad85ed076854": 209228807.9446,
+        "0x99c9fc46f92e8a1c0dec1b1747d010903e884be1": 206212233.9954,
+        "0x73fe25c9f052a1952eaceb1d2a2fb60e07b5dd03": 200000999.8309,
+        "0xc411ab12837f63935b71b6c6643d0f7000e55e4b": 200000017.6,
+        "0x737a271e4449ba0a6af2c4fa3adfddaac36dc479": 200000004.0415,
+        "0xaa246bf639586a6ba46762d378ce50ca4fc654a0": 174999872.3276,
+        "0xf016e1d45ef23bdd414e7a2e4d46e1b34577b508": 153099600.514,
+        "0xb203e1170a30e68dc5b20aac08aa42619842c79e": 137756212.2199,
+        "0x604dd02d620633ae427888d41bfd15e38483736e": 134295113.2825,
+        "0x8c33b442881be03195b864c9be175f38bd272158": 133252680.1276,
+        "0xd3a22590f8243f8e83ac230d1842c9af0404c4a1": 127314683.0374,
+        "0xf54cc14343701a3adbae07e2283c4aeac8dd179a": 126005477.1175,
+        "0xdce83237fbf279c4522e7cac4b10428e2b8694da": 123803451.2358,
+        "0x43684d03d81d3a4c70da68febdd61029d426f042": 122953055.2317,
+        "0x44f1b02d78ed39962600df6440cf8eed3e02a96b": 120412957.5042,
+        "0x5a1e5b56aa33c056ed7bb93b88b1774a456f6694": 119393778.2673,
+        "0x6ac38d1b2f0c0c3b9e816342b1ca14d91d5ff60b": 112890554.3856,
+        "0x0b07f64abc342b68aec57c0936e4b6fd4452967e": 110560592.5659,
+        "0x690c3eebf6ee237f00fc96f9766282f096c191cc": 109368672.8124,
+        "0xbebc44782c7db0a1a60cb6fe97d0b483032ff1c7": 106591817.3969,
+        "0xe4e3eca65460c14a5245b09fee15a92ba09458b6": 103147613.9895,
+        "0x469afe803c54a36674c55231489cf4b61da8c1bc": 101589302.0855,
+        "0x400d8280acf364f683e989462879fd8dd358067d": 100000000,
+        "0xdae4fdcb7fc93738ec6d5b1ea92b7c7f75e4f2f6": 96800017.4925,
+        "0x3cc936b795a188f0e246cbb2d74c5bd190aecf18": 94380228.0524,
+        "0x188034c342712bed86ad6ec97b72ecb7171bfbb9": 93617540.4667,
+        "0x37a807a10e3d0d9c55d089a481e9b30fb7839d64": 93585428.8994,
+        "0x2e42e686c6444781e110775f2623e895e900acbf": 88478126.9399,
+        "0xee136c0389733849dd710ac7104e92c6bf497574": 85000420,
+        "0xb0e0cda794cf6215b229dc6d2f9958ea7ad270d9": 80000008.906,
+        "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621": 77868150.6131,
+        "0x434742703055bd20f42142d9d70b0735a5eb1b14": 77779197.4478,
+        "0xaa8ba7d4611437141192e7ceced531bc0a133efb": 74002336.1641,
+        "0xb62e47d950c1c8b45cb518beacd2ef3f2f3bc123": 73995400.0008,
+        "0x9022b72d67999a3b0d1330ecefca56f83d2ec52c": 71990139.2611,
+        "0xd67f25ef2399a0c769b1a35634c5ce77166714db": 70000009.0208,
+        "0x274d2dd8cea98f63e8c2b54955645dd6dc53783f": 70000000,
+        "0xcffad3200574698b78f32232aa9d63eabd290703": 68700589.8945,
+        "0x1b402de4107b53b52e252739583f7605b25a2d9e": 65000000,
+        "0xeea81c4416d71cef071224611359f6f99a4c4294": 64953158.1089,
+        "0x0e3169cd807ea5fcff8b13ffb1dd7b6b31b98d23": 63981255.8043,
+        "0x735fdf9852e87619f2c65bb87dbdf22e2dcc7397": 63500000,
+        "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec": 60749429.9475,
+        "0xbee64116bd2b1b6373273d01664fbc5532dad06d": 60146680.749,
+        "0x804a7934bd8cd166d35d8fb5a1eb1035c8ee05ce": 60000020.7264,
+        "0xa9acc15d8b74a01e5605eb0f1e815ba98e3a16af": 58744855.0297,
+        "0x5ca38fb7cf2b587026a1650f0d2b0a13c41f5d0f": 57932951.0666,
+        "0x1d791f12bb6808dc08ab365e2ec8913273c00193": 55548045.6962,
+        "0x7f4cc27ecca9163587b9f8b6fc4928aa590fd0b9": 51571719.1472,
+        "0x1298500214c99cc9c844c2d99d741b44a869e427": 50251106.8491,
+        "0xf95334a86d09a6eec74d69da344efaca424b13a9": 50000004.01,
+        "0x3afdc9bca9213a35503b077a6072f3d0d5ab0840": 49657617.1609,
+        "0x548054687ef6c56c6d82e8269e5fd93d8b88fcb2": 49283607.1999,
+        "0x3a9be9d5ccb98a942abd07e2461a3f528b3489b8": 48434727.6405,
+        "0xbd89043e8a74345c54b8593ace5786fdd6878496": 47655403.9058,
+        "0xedde0305b82ace27e6ecf854ff5ec4f4c683dc1f": 47074673.068,
+        "0xa3de8f7ae7847469a64e9f8f23f341a278e4465c": 47074671.828,
+        "0x9bdbe7d4473954f24e2e7768b178ec28cf655b07": 47008406.0373,
+        "0xf188eba3fadc3496b028cbb2c01a6f1367a98014": 46850000.0237
+      }
+    },
+    "USDC": {
+      "price": 0.999688,
+      "cohorts": {
+        "whale": {
+          "usd": 24093204039,
+          "amount": 24100723464.28,
+          "count": 100
+        },
+        "exchange": {
+          "usd": 0,
+          "amount": 0,
+          "count": 0
+        },
+        "contract": {
+          "usd": 0,
+          "amount": 0,
+          "count": 0
+        }
+      },
+      "netFlow": {
+        "whaleAmount": -178960843.9202,
+        "whaleUsd": -178905008,
+        "exchangeAmount": 0,
+        "exchangeUsd": 0
+      },
+      "concentration": {
+        "top10SharePct": 48.85,
+        "hhi": 407
+      },
+      "movers": [
+        {
+          "address": "0xb9277540d8cf63db984aabba91d2669fa67af823",
+          "label": null,
+          "cohort": "whale",
+          "amount": -167687649.459,
+          "usd": -167635331
+        },
+        {
+          "address": "0xc3f2f6c9a765c367c33ed11827bb676250481ca7",
+          "label": null,
+          "cohort": "whale",
+          "amount": -111732358.8248,
+          "usd": -111697498
+        },
+        {
+          "address": "0x1c3b25019ed4e4876e7af7903cc3e1e23287c337",
+          "label": null,
+          "cohort": "whale",
+          "amount": 52078475.5393,
+          "usd": 52062227
+        },
+        {
+          "address": "0x04ce11506e37a173567c5d40ffcaff91c0adf4c9",
+          "label": null,
+          "cohort": "whale",
+          "amount": 30252094.3603,
+          "usd": 30242656
+        },
+        {
+          "address": "0xbc9dff3e8a65e068d3348eda3c117476a2d8b089",
+          "label": null,
+          "cohort": "whale",
+          "amount": 30000000.1602,
+          "usd": 29990640
+        },
+        {
+          "address": "0x38aaef3782910bdd9ea3566c839788af6ff9b200",
+          "label": null,
+          "cohort": "whale",
+          "amount": -24915590.506,
+          "usd": -24907817
+        }
+      ],
+      "entrants": [
+        "0xa21c1c71bdb218b3288df1f0494ce4c62b9f3ff6",
+        "0xefeca1fd01d10f47ebbd82b5ff9629ad9b082cfe",
+        "0x5435bca90789f10c4eb19dcb20d0612e60d9c58f",
+        "0x4d38769e5a15513b6312895a5ce17f0797a59160",
+        "0xc0dbe443a6db61e109608db2422c16ab0708a4d8",
+        "0x83b8499b5637bdf5b4c3ddb5ee1f54a24c8518bd",
+        "0x1d245ec251053320f19c35cfb7baf9d6015d53b7",
+        "0xd6c65c5328d9c0fa0713f907490d1472bf34b8c6"
+      ],
+      "exits": [
+        "0x4e67722883ad992182e83b79bf06a93972963cac",
+        "0xb6f21c97ca5360a95912ac8821e91378c0212b0a",
+        "0xcd949f7e4a710a01550132c1f19df4e8f4e3e921",
+        "0x0988533bcb2e747351f08a365b33e46456c965a1",
+        "0xcee284f754e854890e311e3280b767f80797180d",
+        "0x48eacec240176e28abc63fe08dbf6af0f1043783",
+        "0xfb8d9dcb34cd232004b5a565992223ed8c2b4943",
+        "0x01890472f257c482715d284bbe4810292c8a2cab"
+      ],
+      "balances": {
+        "0x37305b1cd40574e4c5ce33f8e8306be057fd7341": 3495427292.3627,
+        "0xffa69c0080582098af595156240214b742735a5e": 1482999999.8916,
+        "0xad354cfbaa4a8572dd6df021514a3931a8329ef5": 1400000000.5201,
+        "0x38aaef3782910bdd9ea3566c839788af6ff9b200": 1090821893.892,
+        "0xe20d20b0cc4e44cd23d5b0488d5250a9ac426875": 1000000000.3955,
+        "0x40ec5b33f54e0e8a33a975908c5ba1c14e5bbbdf": 939146397.8192,
+        "0x5227f603c1ee34ce3c06efe6477003bdfccb2f8c": 823000000,
+        "0x08f619716db7c6245401b543e59acac1d25cb483": 522824287.691,
+        "0x98c23e9d8f34fefb1b7bd6a91b7ff122f4e16f5c": 519698630.3683,
+        "0x420ef1f25563593af5fe3f9b9d3bc56a8bd8c104": 500000103.0376,
+        "0x3b4d794a66304f130a4db8f2551b0070dfcf5ca7": 484459145.8586,
+        "0xb45465f0692c1266aa28da8c78fa19e2e147f61c": 450580965.4113,
+        "0xa5e4939f7cdd01a22d34dc9a29e45e9925b6cd62": 382023862.9593,
+        "0x54999886b6153975d839220df767475d59d7c907": 341249241.1365,
+        "0x6abc301915d33ce024a27d357d0b7679c9ae74c0": 338853420.0288,
+        "0x0efba7fadab2b7c95a601be6fe9dcb93f4a7b5d1": 338841000.5454,
+        "0xd29dc81e3db90ca4f6c51d5b2ced61c1a8e19502": 338552319.2071,
+        "0x36db199f0a1cd131ad0b5cf4fe94286faab9fda5": 335488313.7063,
+        "0x448c642074d7be4c5fc25929bb5536f772cd9d5c": 329105192.1048,
+        "0xe0356742a0441e64e5247dd4f4d56f9e4549e764": 328489128.7395,
+        "0x87fc29c23a5a408f490a500d680c133644525162": 325671178.5674,
+        "0x100c5e20c4261bc2056ed6b4f64cd9cff2f8e488": 319664592.6228,
+        "0x6709383e211ab08a6e3270532e756220400424a6": 310603625.0756,
+        "0xbc9dff3e8a65e068d3348eda3c117476a2d8b089": 303999810.4714,
+        "0xe1940f578743367f38d3f25c2d2d32d6636929b6": 299999999.0396,
+        "0x1d7ceccee9d055ce790e463204ec8148d4952908": 297874404.3705,
+        "0xa073345811e360e9b66f24bc11f3a4bfa924f236": 259188449.5389,
+        "0xfbe804a9a7009dac6e12307dab066a9733bcc33d": 250464182.8916,
+        "0x2744dfd9898f0babbc570cc594bbbc84b487a22b": 249528361.4423,
+        "0x1cba79cf8dd10d0d6cd6f098b34dfc3499377829": 248879535.266,
+        "0x38deed04e386376d2fda3fafc7e64867e9702e66": 199045398.5197,
+        "0x1c3b25019ed4e4876e7af7903cc3e1e23287c337": 177432925.7094,
+        "0xc3f2f6c9a765c367c33ed11827bb676250481ca7": 156267641.4164,
+        "0x66dae5dc633c09e9f788768692dd93265b9f71d2": 128899988.0964,
+        "0xca8c67d90bec1962e8fa334d687a1ceddb681f4e": 122543473.0247,
+        "0xce43851485f437005ef3c1821e250c4d3c53b946": 115320796.6769,
+        "0xc3d688b66703497daa19211eedff47f25384cdc3": 112155542.6886,
+        "0xb9277540d8cf63db984aabba91d2669fa67af823": 111464988.1548,
+        "0xf417b3871a242930a264fca111a8a59c74d375d2": 110000000.1202,
+        "0x1597e4b7cf6d2877a1d690b6088668afdb045763": 109417225.0321,
+        "0x38195abcb374a78428a10b85f1562e6829b560b0": 108092487.9851,
+        "0x040d6d590f4deb5013cdfdd7cd0df46ec9fe0f3f": 103667442.3697,
+        "0x2f9ec5662c1199c028edc1f3eca0c22aa279f2b4": 100000000.09,
+        "0x08b0c06a8aca3a1f373bc9934170bc0bd1de7eec": 100000000.09,
+        "0xa97decefd59f2850ac3a3a67e389d99cda8c4e33": 100000000.09,
+        "0xc2e559609e21165f76f6130197045eb74b27564d": 100000000.09,
+        "0x17773e522a2112f791fd8d2069e272c202d0671c": 100000000.09,
+        "0xe4e58c916e56fe06e367cda5cc72f5e343935870": 100000000.09,
+        "0x8e23fc0755a27f8d194f755a58a9b33a5c56f0c0": 100000000.09,
+        "0x18e9745b7d9f0017a3c73d1bcd9e4222066baa96": 100000000.09,
+        "0x6d0d37f5080ce8a154c0c5149703f4f3c27f4e46": 100000000.09,
+        "0x5558d849117fed5523a18ccd37d5181e12b0d970": 99999999.0001,
+        "0x04ce11506e37a173567c5d40ffcaff91c0adf4c9": 99833246.109,
+        "0x9db8e98c958740ad43b3f62c4d614b53d3829c46": 92674097.58,
+        "0x3f07566d6b5febfbd0b813b857bb388c2bd15569": 90955777.0681,
+        "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb": 87458454.7608,
+        "0x2c818e977ecbfd1a99682b30eaf2ab9313729101": 86430310.5821,
+        "0x517ce9b6d1fcffd29805c3e19b295247fcd94aef": 85423641.6724,
+        "0x4abf966ea49225a6744c57c53ceeea7ed84bdb75": 84000010,
+        "0x6b71f27b465e78923597b390967575e39166121e": 82819196.7266,
+        "0xe06fc8f90f07a42dcc3cd53ab9fa4364168f095d": 76715222.4308,
+        "0x67ce0fe57ce9e524cce970f3ff18bf89f0d426cd": 76233794.7759,
+        "0xe68a4106a4a7747dfd0eb4351374d2d1c486f68e": 76199454.7168,
+        "0x5f12c426ab07a0e163f9b92a1f68c60f74d4d83a": 75000000,
+        "0x908ebe617dc5e34112abb3a7fa4d444797ea4f1c": 75000000,
+        "0x10098c8a1130eac6223c72e33b8971cf06d33221": 74617187.2555,
+        "0xadf0dd0096f158db1335bcada1499a7e66ebf04c": 74163393.6473,
+        "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621": 72695629.1912,
+        "0x2a31fea7609901f18bb0e8d9c359de449ff33375": 71469659.6212,
+        "0x77942015642293cf8047b90179ffb8b488174fd5": 70834013.4564,
+        "0x6ca21123b4ee4e3cc1fd9a03dd737719ef3ac767": 70753925.8107,
+        "0x705153658f15816a74a49ab07e85481b8da09cda": 69756546.4105,
+        "0x549d835356d92983abb76e4cae639f7857963425": 67057293.1272,
+        "0xa21c1c71bdb218b3288df1f0494ce4c62b9f3ff6": 67000000.0603,
+        "0xefeca1fd01d10f47ebbd82b5ff9629ad9b082cfe": 67000000.0603,
+        "0x5435bca90789f10c4eb19dcb20d0612e60d9c58f": 67000000.0603,
+        "0x4d38769e5a15513b6312895a5ce17f0797a59160": 67000000.0603,
+        "0xc0dbe443a6db61e109608db2422c16ab0708a4d8": 67000000.0603,
+        "0xbd02c51150a4ab6ce97b9de2025644594f3e75b8": 66860213.5145,
+        "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43": 64230840.2268,
+        "0x77777777dcc4d5a8b6e418fd04d8997ef11000ee": 62835031.9669,
+        "0xf60dc2b5079abde7d4cc0cc1920f184dc9dc4907": 62293801.4846,
+        "0x72187db55473b693ded367983212fe2db3768829": 61564834.297,
+        "0xffcc5629985e355b7fb6154b198730ad6c1d5237": 61340414.4077,
+        "0xd97707b432ca55af971ba6cc256c6b6be629ee37": 60246949.3778,
+        "0x804a7934bd8cd166d35d8fb5a1eb1035c8ee05ce": 60000003.8604,
+        "0xdc0a5b8a0fdbd89aa05b567f50dc510521e636de": 58942921.9946,
+        "0x03225a9c6491bdc29436e00827db5688f0ec1ac3": 57755100.0111,
+        "0x862ba1b8a4e89eeb443ff2b6b87c478d0d3fec96": 55149194.6132,
+        "0xac665a44d46194eb9826d6f93fb5cc93bc2654b4": 54046892.5589,
+        "0x33689be5f23600585d298f32d7c26802c62794af": 54000010,
+        "0x83b8499b5637bdf5b4c3ddb5ee1f54a24c8518bd": 54000000.0486,
+        "0x1d245ec251053320f19c35cfb7baf9d6015d53b7": 54000000.0486,
+        "0xd6c65c5328d9c0fa0713f907490d1472bf34b8c6": 54000000.0486,
+        "0x55fe002aeff02f77364de339a1292923a15844b8": 51772696.5048,
+        "0xd6fe4aa4f4117c1af2180feaaee8599c7379f1ff": 50850459.3327,
+        "0x4c4283f01da1dfdbb0f0c69eaba776abccf91adf": 50000000.125,
+        "0x7a1ff191e0e496bfd1f38a0e45627b3cceb77a3e": 50000000.02,
+        "0xbc84f45c0eee6e650a743d2e58e3e3af04f990be": 50000000.02,
+        "0x499f23ee6d52be85971f30913edc2525c22b4802": 50000000.01
+      }
+    },
+    "SOL": {
+      "price": 59.31,
+      "cohorts": {
+        "whale": {
+          "usd": 2093169,
+          "amount": 35292.01,
+          "count": 2
+        },
+        "exchange": {
+          "usd": 533790204,
+          "amount": 9000003.44,
+          "count": 1
+        },
+        "contract": {
+          "usd": 0,
+          "amount": 0,
+          "count": 0
+        }
+      },
+      "netFlow": {
+        "whaleAmount": -8885.8257,
+        "whaleUsd": -527018,
+        "exchangeAmount": 0.0015,
+        "exchangeUsd": 0
+      },
+      "concentration": {
+        "top10SharePct": 100,
+        "hhi": 9922
+      },
+      "movers": [
+        {
+          "address": "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS",
+          "label": null,
+          "cohort": "whale",
+          "amount": -8885.8257,
+          "usd": -527018
+        },
+        {
+          "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+          "label": "Coinbase",
+          "cohort": "exchange",
+          "amount": 0.0015,
+          "usd": 0
+        }
+      ],
+      "entrants": [],
+      "exits": [],
+      "balances": {
+        "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM": 9000003.4385,
+        "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS": 34073.1246,
+        "GThUX1Atko4tqhN2NaiTazWSeFWMuiUvfFnyJyUghFMJ": 1218.8898
+      }
+    }
+  }
+}
