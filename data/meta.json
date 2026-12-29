@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-29T01:37:18.145Z",
+  "generatedAt": "2026-12-29T14:45:08.234Z",
   "assetCount": 5,
-  "okCount": 4,
+  "okCount": 5,
   "sources": [
     "Solana RPC getMultipleAccounts (solana-rpc.publicnode.com)",
+    "blockchain.info (curated BTC whales)",
     "coingecko.com (prices)",
     "ethplorer.io (top token holders)",
     "public JSON-RPC (ethereum-rpc.publicnode.com)"
